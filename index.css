@@ -1,0 +1,366 @@
+/*Menu de Navegação*/
+body {
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+.menu {
+    background-color: #333;
+    padding: 10px 0;
+}
+/*Lista de itens*/
+.menu ul {
+    display: flex;
+    list-style: none;
+    padding: 0%;
+    margin: 0;
+}
+/*Itens*/
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+/*Hover (efeito ao passar o mouse)*/
+.menu a:hover {
+  background-color: darkmagenta;
+  border-radius: 5px;
+}
+/*Quem eu sou*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+/*Card*/
+.card1 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card1 h1 {
+  margin-top: 0;
+  color: #333;
+}
+.card1 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.card1 {
+  width: 900px;
+  margin: 0 auto;
+}
+/*Minha foto*/
+.perfil {
+  text-align: none;
+}
+img {
+  width: 200px;
+  border-radius: 10px; /*cantos arredondados*/
+}
+.foto {
+  width: 270px;
+  transition: 0.3s;  /*Tamanho*/
+}
+
+/*Hover (efeito ao passar o mouse)*/
+.foto:hover {
+  transform: scale(1.1); 
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+.card2 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card2 h2 {
+  margin-top: 0;
+  color: #333;
+}
+.card2 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.card2 {
+   width: 900px;
+  margin: 0 auto;
+} 
+
+/*Sobre*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+.sobre {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.sobre h1 {
+  margin-top: 0;
+  color: #333;
+}
+.sobre p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.sobre {
+  width: 900px;
+  margin: 0 auto;
+}
+.sobre2 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.sobre2 h2 {
+  margin-top: 0;
+  color: #333;
+}
+.sobre2 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.sobre2 {
+  width: 900px;
+  margin: 0 auto;
+}
+.sobre3 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.sobre3 h3 {
+  margin-top: 0;
+  color: black;
+  font-size: larger;
+}
+.sobre3 p {
+  color: #333;
+  line-height: 1.6;
+  font-size: larger;
+}
+.sobre3 {
+  width: 900px;
+  margin: 0 auto;
+}
+.sobre4 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.sobre4 h4 {
+  margin-top: 0;
+  color: #333;
+  font-size: large;
+}
+.sobre4 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.sobre4 {
+  width: 900px;
+  margin: 0 auto;
+}
+.sobre5 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.sobre5 h5 {
+  margin-top: 0;
+  color: #333;
+  font-size: large;
+}
+.sobre5 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.sobre5 {
+  width: 900px;
+  margin: 0 auto;
+} 
+
+/*Contatos*/
+body {
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+.links {
+    border-bottom: #333;
+    padding: 10px 0;
+}
+.links ul {
+    display: flex;
+    list-style: none;
+    padding: 0%;
+    margin: 0;
+}
+.links a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+.links a:hover {
+  background-color: orange;
+  border-radius: 5px;
+}
+.links {
+  width: 900px;
+  margin: 0 auto;
+}
+/*Meios de contato*/
+.contatos {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.contatos h1 {
+  margin-top: 0;
+  color: #333;
+}
+.contatos h2 {
+  margin-top: 0;
+  color: #333;
+  font-size: larger;
+}
+.contatos p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.contatos {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/*Portifólio*/
+
+img {
+  width: 200px;
+  border-radius: 10px; /*cantos arredondados*/
+}
+.foto2 {
+  width: 270px;
+  transition: 0.3s;  /*Tamanho*/
+}
+
+/*Hover (efeito ao passar o mouse)*/
+.foto2:hover {
+  transform: scale(2.3); 
+}
+
+.portifolio1 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.portifolio1 h1 {
+  margin-top: 0;
+  color: #333;
+}
+.portifolio1 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.portifolio1 {
+  width: 900px;
+  margin: 0 auto;
+}
+
+.portifolio2 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.portifolio2 h1 {
+  margin-top: 0;
+  color: #333;
+}
+.portifolio2 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: larger;
+}
+.portifolio2 {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/*Novidades*/
+.card3 {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 20px; /*arrendondado*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card3 h1 {
+  margin-top: 0;
+  color: #333;
+}
+.card3 p {
+  color: #555;
+  line-height: 1.6;
+  font-size: x-large;
+}
+.card3 {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* Estilo padrão (desktop) */
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+  .container {
+    padding: 10px;
+  }
+}
